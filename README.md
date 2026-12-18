@@ -13,7 +13,6 @@
   <a href="#-tech-stack">Stack</a> &nbsp;•&nbsp;
   <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
   <a href="#-journey">Journey</a> &nbsp;•&nbsp;
-  <a href="#-github-stats">Stats</a> &nbsp;•&nbsp;
   <a href="#-contribution-snake">Snake</a> &nbsp;•&nbsp;
   <a href="#-contact">Contact</a>
 </p>
