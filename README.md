@@ -192,69 +192,6 @@ timeline
     2027 : B.Sc. Computer Science - AI
 ```
 
-### 💼 Experience
-
-<details open>
-<summary><b>🧠 AI / LLM Trainee — TIPS Hindawi</b> &nbsp;|&nbsp; <code>Aug 2026 – Oct 2026</code> &nbsp;|&nbsp; Remote</summary>
-
-<br/>
-
-- Built **Retrieval-Augmented Generation (RAG)** pipelines using LangChain, vector databases and Hugging Face embeddings
-- Evaluated and optimized LLMs (**Mistral, GPT, Claude**) through prompt engineering
-- Deployed web interfaces with **Streamlit**
-
-</details>
-
-<details>
-<summary><b>🛢️ Software & IT Systems Trainee — Petrobel (Belayim Petroleum Company)</b> &nbsp;|&nbsp; <code>Aug 2026 – Sep 2026</code> &nbsp;|&nbsp; In-Person</summary>
-
-<br/>
-
-- Studied enterprise software architecture and IT operations in oil & gas
-- Worked with cross-functional teams to improve internal data workflows
-
-</details>
-
-<details>
-<summary><b>📡 Machine Learning for Data Analysis — National Telecommunication Institute (NTI)</b> &nbsp;|&nbsp; <code>Jun 2026 – Aug 2026</code> &nbsp;|&nbsp; In-Person</summary>
-
-<br/>
-
-- Implemented supervised and unsupervised models (**Random Forest, Gradient Boosting, SVM, Neural Networks**) with scikit-learn and TensorFlow
-- Built preprocessing, EDA, cross-validation and hyperparameter-tuning pipelines on real-world datasets
-
-</details>
-
-<details>
-<summary><b>🏛️ AI & Data Science Trainee — Information Technology Institute (ITI)</b> &nbsp;|&nbsp; <code>Aug 2025 – Sep 2025</code> &nbsp;|&nbsp; Remote</summary>
-
-<br/>
-
-- Developed end-to-end AI/ML pipelines (cleaning, EDA, feature engineering, deep learning models)
-- Optimized accuracy through systematic experimentation and presented findings to stakeholders
-
-</details>
-
-<details>
-<summary><b>📡 Machine Learning Trainee — National Telecommunication Institute (NTI)</b> &nbsp;|&nbsp; <code>Jul 2025 – Aug 2025</code> &nbsp;|&nbsp; Remote</summary>
-
-<br/>
-
-- Trained classification and regression models using regularization, feature scaling and tuning
-- Built reproducible, documented training workflows
-
-</details>
-
-<details>
-<summary><b>🤖 AI Model Trainer & Evaluator — Outlier</b> &nbsp;|&nbsp; <code>Jul 2024 – Aug 2024</code> &nbsp;|&nbsp; Remote</summary>
-
-<br/>
-
-- Evaluated and trained LLMs on multi-step mathematical reasoning
-- Verified accuracy and step-by-step logic against **RLHF** criteria
-
-</details>
-
 ### 🎓 Education
 
 **Benha University (BFCAI)**: B.Sc. in Computer Science, Artificial Intelligence · Expected 2027 · **GPA 3.71 / 4.00**
