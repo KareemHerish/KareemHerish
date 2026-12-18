@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:7C3AED,100:06B6D4&height=300&section=header&text=Kareem%20Salah&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20LLMs%20%26%20RAG%20%E2%80%A2%20Computer%20Vision&descAlignY=58&descSize=22" width="100%" alt="Kareem Salah header"/>
+<img src="https://raw.githubusercontent.com/KareemHerish/KareemHerish/main/assets/header.svg" width="100%" alt="Kareem Salah header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=00F5D4&center=true&vCenter=true&width=900&height=50&lines=AI+Engineer+%7C+Machine+Learning+%7C+LLMs+%26+RAG;Building+intelligent+systems+that+make+life+easier;Computer+Vision+with+YOLOv8+to+YOLOv11;Now+exploring+Agentic+AI+%26+AI+Agents" alt="Typing SVG"/>
@@ -63,8 +63,6 @@ class KareemSalah:
         return "Turn complex problems into practical, scalable AI solutions."
 ```
 
----
-
 ## 🧰 Tech Stack
 
 <div align="center">
@@ -100,8 +98,6 @@ flowchart LR
 ```
 
 </details>
-
----
 
 ## 🚀 Featured Projects
 
@@ -285,7 +281,6 @@ timeline
 - 🚀 **NASA Space Apps Cairo**, Hackathon Participant (Oct 2025): built ML models for the Climate Change Challenge in a multidisciplinary team
 - 🎓 **Student Union, AI Committee**, Member & Coordinator (Jul – Sep 2025): led technical initiatives, delivered workshops and mentored members
 - ⚡ **IEEE BUB SB**, Active Member (Oct – Dec 2025)
-
 
 ## 🐍 Contribution Snake
 
