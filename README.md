@@ -30,7 +30,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=612FBC&height=6" width="100%" alt=""/>
 
 ## 👤 About
 
@@ -188,7 +188,7 @@ Full game with **Minimax + Alpha-Beta** AI, heuristic evaluation, multithreading
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=46238B&height=6" width="100%" alt=""/>
 
 ## 🧭 Journey
 
@@ -292,7 +292,7 @@ timeline
 </picture>
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=2A185A&height=6" width="100%" alt=""/>
 
 ## 📫 Contact
 
@@ -306,6 +306,6 @@ timeline
 
 ### ✨ Idea → Data → Model → Impact ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:0f0c29&height=140&section=footer&text=Let%27s%20build%20something%20amazing%20with%20AI&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0f0c29&height=140&section=footer&text=Let%27s%20build%20something%20amazing%20with%20AI&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt="footer"/>
 
 </div>
