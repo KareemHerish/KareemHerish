@@ -40,7 +40,6 @@ My foundation spans **Machine Learning, Deep Learning, Computer Vision, NLP, Tra
 
 - 🎓 **B.Sc. Computer Science (AI)** @ Benha University (BFCAI), GPA **3.71 / 4.00**, Expected 2027
 - 📚 Building **RAG pipelines** with LangChain, vector databases & Hugging Face
-- 👁️ Detecting objects with **YOLOv8 → YOLOv11**
 - 🤖 Exploring **AI Agents** & intelligent system architecture
 - 🌍 Based in **Qalyubia, Egypt** 🇪🇬 · Arabic (Native) · English (B2)
 - 🤝 Open to collaborations, internships & AI projects
