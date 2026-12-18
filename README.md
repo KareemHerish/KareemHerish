@@ -289,24 +289,6 @@ timeline
 - 🎓 **Student Union, AI Committee**, Member & Coordinator (Jul – Sep 2025): led technical initiatives, delivered workshops and mentored members
 - ⚡ **IEEE BUB SB**, Active Member (Oct – Dec 2025)
 
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KareemHerish&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5D4&icon_color=7C3AED&include_all_commits=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KareemHerish&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00F5D4&langs_count=8" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=KareemHerish&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=00F5D4&currStreakLabel=00F5D4" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KareemHerish&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F5D4&line=7C3AED&point=ffffff" width="100%" alt="Contribution graph"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=KareemHerish&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
-
-</div>
-
----
 
 ## 🐍 Contribution Snake
 
