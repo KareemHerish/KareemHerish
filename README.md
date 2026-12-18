@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=00F5D4&center=true&vCenter=true&width=900&height=50&lines=AI+Engineer+%7C+Machine+Learning+%7C+LLMs+%26+RAG;Building+intelligent+systems+that+make+life+easier;Computer+Vision+with+YOLOv8+to+YOLOv11;Now+exploring+Agentic+AI+%26+AI+Agents" alt="Typing SVG"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <p>
   <a href="#-about">About</a> &nbsp;•&nbsp;
@@ -22,7 +22,7 @@
 <a href="mailto:kareemherish@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 <img src="https://komarev.com/ghpvc/?username=KareemHerish&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS&base=500" alt="Profile views"/>
 
-<br/><br/>
+<br/>
 
 | 🔭 Building | 🌱 Learning | 🎯 Focus |
 |:---:|:---:|:---:|
@@ -30,7 +30,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=612FBC&height=6" width="100%" alt=""/>
+<img src="assets/divider-1.svg" width="100%" alt=""/>
 
 ## 👤 About
 
@@ -188,7 +188,7 @@ Full game with **Minimax + Alpha-Beta** AI, heuristic evaluation, multithreading
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=46238B&height=6" width="100%" alt=""/>
+<img src="assets/divider-2.svg" width="100%" alt=""/>
 
 ## 🧭 Journey
 
@@ -292,7 +292,7 @@ timeline
 </picture>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=2A185A&height=6" width="100%" alt=""/>
+<img src="assets/divider-3.svg" width="100%" alt=""/>
 
 ## 📫 Contact
 
@@ -302,10 +302,10 @@ timeline
 <a href="https://www.linkedin.com/in/kareem-herish"><img src="https://img.shields.io/badge/LinkedIn-Kareem_Salah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://kareem-salah-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View_My_Work-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
-<br/><br/>
+<br/>
 
 ### ✨ Idea → Data → Model → Impact ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0f0c29&height=140&section=footer&text=Let%27s%20build%20something%20amazing%20with%20AI&fontSize=22&fontColor=ffffff&fontAlignY=68" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="footer"/>
 
 </div>
