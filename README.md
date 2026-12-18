@@ -8,15 +8,6 @@
 
 <br/>
 
-<p>
-  <a href="#-about">About</a> &nbsp;•&nbsp;
-  <a href="#-tech-stack">Stack</a> &nbsp;•&nbsp;
-  <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
-  <a href="#-journey">Journey</a> &nbsp;•&nbsp;
-  <a href="#-contribution-snake">Snake</a> &nbsp;•&nbsp;
-  <a href="#-contact">Contact</a>
-</p>
-
 <a href="https://www.linkedin.com/in/kareem-herish"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://kareem-salah-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:kareemherish@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
