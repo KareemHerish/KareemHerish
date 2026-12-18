@@ -192,11 +192,11 @@ timeline
     2027 : B.Sc. Computer Science - AI
 ```
 
-### 🎓 Education
+## 🎓 Education
 
 **Benha University (BFCAI)**: B.Sc. in Computer Science, Artificial Intelligence · Expected 2027 · **GPA 3.71 / 4.00**
 
-### 🏅 Certifications
+## 🏅 Certifications
 
 | | | |
 |:---|:---|:---|
@@ -204,7 +204,7 @@ timeline
 | 📊 **AI & Data Science Program**<br/>ITI | 🌐 **HCIA-AI Fundamentals**<br/>Huawei | 🔬 **Deep Learning**<br/>Mahara Tech (MCIT) |
 | 📘 **ML Specialization**<br/>LinkedIn Learning | 🐍 **Python Programming**<br/>Mahara Tech (MCIT) | 🛢️ **Petrobel Training Certificate**<br/>Belayim Petroleum Company |
 
-### 🌍 Community & Volunteering
+## 🌍 Community & Volunteering
 
 - 🚀 **NASA Space Apps Cairo**, Hackathon Participant (Oct 2025): built ML models for the Climate Change Challenge in a multidisciplinary team
 - 🎓 **Student Union, AI Committee**, Member & Coordinator (Jul – Sep 2025): led technical initiatives, delivered workshops and mentored members
