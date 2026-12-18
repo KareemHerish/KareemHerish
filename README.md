@@ -21,7 +21,6 @@
 <a href="https://www.linkedin.com/in/kareem-herish"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://kareem-salah-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:kareemherish@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-<img src="https://img.shields.io/github/followers/KareemHerish?style=for-the-badge&logo=github&color=181717&label=Followers" alt="Followers"/>
 <img src="https://komarev.com/ghpvc/?username=KareemHerish&style=for-the-badge&color=06B6D4&label=PROFILE+VIEWS" alt="Profile views"/>
 
 <br/><br/>
