@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kareem Salah - AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a5f3fc"/>
+    </linearGradient>
+    <style>
+      .title { font: 800 78px 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#txt); animation: rise 1.2s ease-out both; }
+      .sub { font: 500 24px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e0f2fe; letter-spacing: 3px; animation: rise 1.2s ease-out .4s both; }
+      .node { fill: #ffffff; animation: pulse 3s ease-in-out infinite; }
+      .d2 { animation-delay: .8s; }
+      .d3 { animation-delay: 1.6s; }
+      .link { stroke: #ffffff; stroke-opacity: .2; stroke-width: 1.2; }
+      .wave1 { animation: sway 8s ease-in-out infinite alternate; }
+      .wave2 { animation: sway 11s ease-in-out infinite alternate-reverse; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes pulse { 0%, 100% { opacity: .25; } 50% { opacity: .95; } }
+      @keyframes sway { from { transform: translateX(-70px); } to { transform: translateX(0); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- neural network decoration -->
+  <g>
+    <line class="link" x1="80" y1="60" x2="180" y2="120"/>
+    <line class="link" x1="180" y1="120" x2="120" y2="220"/>
+    <line class="link" x1="180" y1="120" x2="260" y2="70"/>
+    <line class="link" x1="180" y1="120" x2="300" y2="200"/>
+    <line class="link" x1="120" y1="220" x2="300" y2="200"/>
+
+    <line class="link" x1="900" y1="50" x2="1000" y2="130"/>
+    <line class="link" x1="1000" y1="130" x2="1100" y2="70"/>
+    <line class="link" x1="1000" y1="130" x2="940" y2="210"/>
+    <line class="link" x1="1000" y1="130" x2="1050" y2="230"/>
+    <line class="link" x1="1100" y1="70" x2="1140" y2="190"/>
+    <line class="link" x1="1050" y1="230" x2="1140" y2="190"/>
+
+    <circle class="node" cx="80" cy="60" r="5"/>
+    <circle class="node d2" cx="180" cy="120" r="7"/>
+    <circle class="node d3" cx="120" cy="220" r="5"/>
+    <circle class="node" cx="260" cy="70" r="4"/>
+    <circle class="node d2" cx="300" cy="200" r="6"/>
+
+    <circle class="node d3" cx="900" cy="50" r="4"/>
+    <circle class="node" cx="1000" cy="130" r="7"/>
+    <circle class="node d2" cx="1100" cy="70" r="5"/>
+    <circle class="node d3" cx="1050" cy="230" r="6"/>
+    <circle class="node" cx="940" cy="210" r="4"/>
+    <circle class="node d2" cx="1140" cy="190" r="5"/>
+  </g>
+
+  <!-- text -->
+  <text class="title" x="600" y="148" text-anchor="middle">Kareem Salah</text>
+  <text class="sub" x="600" y="200" text-anchor="middle">AI Engineer • LLMs &amp; RAG • Computer Vision</text>
+
+  <!-- waves -->
+  <path class="wave1" d="M-100 245 C 100 205 300 285 500 245 S 900 205 1100 245 S 1300 270 1300 245 L1300 300 L-100 300 Z" fill="#ffffff" fill-opacity=".07"/>
+  <path class="wave2" d="M-100 265 C 100 235 300 295 500 265 S 900 235 1100 265 S 1300 285 1300 265 L1300 300 L-100 300 Z" fill="#ffffff" fill-opacity=".09"/>
+</svg>
