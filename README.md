@@ -97,7 +97,7 @@ flowchart LR
 <td width="50%" valign="top">
 
 ### 🏥 Public Health AI Chatbot ⭐
-Non-diagnostic health assistant for the Egyptian public, using **RAG grounded in WHO, CDC & MedlinePlus**, with guardrails and emergency triage handoff.
+Non-diagnostic health assistant for the Egyptian public, using **RAG over 1,148 documents** (WHO, MedlinePlus, NHS and an Arabic dataset), with guardrails and emergency escalation. **98.8% Recall@5** on 1,088 title-based queries.
 
 `RAG` `NLP` `Guardrails`
 
@@ -119,9 +119,9 @@ AI career copilot built on **Gemini + RAG** over CV sections, with multi-turn me
 <td width="50%" valign="top">
 
 ### 💰 O&A Management
-AI financial platform automating invoice management: **OCR extraction, duplicate/fraud detection** and NLP expense categorization.
+AI invoice portal that turns Arabic or English order messages into **structured invoices**, with a 3-model fallback, Google Sheets sync and sales analytics.
 
-`OCR` `NLP` `LLMs`
+`NLP` `LLMs` `React 19` `TypeScript`
 
 [🔗 Repository](https://github.com/KareemHerish/Data-Entry-and-invoice-Latest)
 
@@ -129,7 +129,7 @@ AI financial platform automating invoice management: **OCR extraction, duplicate
 <td width="50%" valign="top">
 
 ### 🩻 Pneumonia Classification (XAI)
-Chest X-ray pneumonia classifier built with **ANN, CNN & Transfer Learning**, with **Grad-CAM** explainability to show why the model makes each prediction.
+Chest X-ray pneumonia classifier built with **ANN, CNN & Transfer Learning**, with **Grad-CAM** explainability to show why the model makes each prediction. Best model: **96.2% recall** and **0.957 ROC-AUC** on 624 test images.
 
 `CNN` `Transfer Learning` `XAI` `Grad-CAM`
 
@@ -148,8 +148,8 @@ Computer vision pipeline detecting **22 waste classes** with **90% mAP50**. Benc
 </td>
 <td width="50%" valign="top">
 
-### ⚽ FIFA 23 Rating Prediction
-Regression models predicting player ratings, with EDA and feature-importance analysis.
+### ⚽ FIFA 22 Rating Prediction
+15 regression models compared on 16,210 players. Tuned Gradient Boosting reached **0.966 R²** and **0.84 MAE**.
 
 `Scikit-learn` `Regression` `EDA`
 
